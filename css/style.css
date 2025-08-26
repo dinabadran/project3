@@ -1,0 +1,851 @@
+/* -------------------- Start Global Rules -------------------- */
+/* استدعاء الخطوط من Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap");
+
+/* ======================= Base Body ======================= */
+body {
+  font-family: "Open Sans", sans-serif;  /* الخط الأساسي للجسم */
+  background-color: #ffffff;             /* لون الخلفية */
+  overflow-x: hidden;                    /* منع التمرير الأفقي */
+}
+
+/* ======================= Global Padding Classes ======================= */
+/* Padding كامل أعلى وأسفل */
+.layout_padding { padding: 90px 0; }
+
+/* Padding كامل أعلى وأسفل أصغر */
+.layout_padding2 { padding: 75px 0; }
+
+/* Padding أعلى فقط */
+.layout_padding2-top { padding-top: 75px; }
+
+/* Padding أسفل فقط */
+.layout_padding2-bottom { padding-bottom: 75px; }
+
+/* Padding أعلى فقط أكبر */
+.layout_padding-top { padding-top: 90px; }
+
+/* Padding أسفل فقط أكبر */
+.layout_padding-bottom { padding-bottom: 90px; }
+
+/* ======================= Font for Headings ======================= */
+h1, h2 {
+  font-family: 'Dancing Script', cursive; /* الخط المستخدم للعناوين */
+}
+
+/* ======================= Heading Container ======================= */
+.heading_container {
+  display: -webkit-box;       /* دعم قديم لمتصفحات WebKit */
+  display: -ms-flexbox;       /* دعم قديم لمتصفح IE */
+  display: flex;              /* Flexbox حديث */
+  flex-direction: column;     /* ترتيب العناصر عمودياً */
+  -webkit-box-align: start;   /* دعم قديم لـ WebKit */
+  -ms-flex-align: start;      /* دعم قديم لـ IE */
+  align-items: flex-start;    /* محاذاة العناصر للبداية */
+}
+
+/* ======================= Heading Styles ======================= */
+.heading_container h2 {
+  position: relative;   /* لتسهيل إضافة عناصر داخلية أو خطوط */
+  margin-bottom: 0;     /* إزالة المسافة السفلية */
+  font-size: 2.5rem;    /* حجم الخط */
+  font-weight: bold;     /* سمك الخط */
+}
+
+/* تغيير لون جزء من العنوان */
+.heading_container h2 span { color: #ffbe33; }
+
+/* فقرات داخل heading container */
+.heading_container p {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+/* ======================= Centered Heading ======================= */
+.heading_container.heading_center {
+  align-items: center;   /* محاذاة العناصر في الوسط */
+  text-align: center;    /* النص في الوسط */
+}
+
+/* ======================= Links ======================= */
+a, a:hover, a:focus {
+  text-decoration: none; /* إزالة التسطير */
+}
+
+a:hover, a:focus { color: initial; }
+
+/* ======================= Buttons ======================= */
+.btn, .btn:focus {
+  outline: none !important; /* إزالة الإطار الافتراضي عند التركيز */
+  box-shadow: none;         /* إزالة الظل الافتراضي عند التركيز */
+}
+
+/* ======================= Responsive Container ======================= */
+@media (min-width: 768px) { .container { width: 750px; } }
+@media (min-width: 992px) { .container { width: 970px; } }
+@media (min-width: 1200px) { .container { width: 1170px; } }
+
+
+
+
+/* ================= Hero Area ================= */
+.hero_area {
+  position: relative; /* وضع نسبي لتحديد عناصر الأطفال بشكل مطلق */
+}
+
+.hero_area .bg-box img {
+  width: 100%;        /* عرض الصورة كامل */
+  height: 100vh;      /* ارتفاع الصورة يملأ نافذة العرض */
+  object-fit: cover;  /* لتغطية المساحة دون تشويه الصورة */
+}
+
+/* ================= Header Section ================= */
+.header_section {
+  position: absolute;        /* وضع الهيدر فوق الصورة */
+  top: 0;                    /* تثبيت الهيدر في الأعلى */
+  width: 100%;               /* عرض الهيدر كامل الشاشة */
+  z-index: 10;               /* ليظهر فوق عناصر الهيرو */
+  padding: 10px 0;           /* حشو عمودي */
+}
+
+/* ================= Navbar Brand ================= */
+.navbar .navbar-brand span {
+  color: #fff;               /* لون النص أبيض */
+  font-size: 28px;           /* حجم الخط */
+  font-weight: bold;         /* سمك الخط */
+    font-family: 'Dancing Script', cursive; /* الخط المستخدم للعناوين */
+
+}
+
+/* ================= Navbar Links ================= */
+.navbar-nav .nav-link {
+  color: #fff;               /* لون النص أبيض */
+  margin: 0 10px;            /* مسافة أفقية بين الروابط */
+  font-weight: 500;           /* سمك الخط متوسط */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f39c12;            /* لون الرابط عند المرور */
+}
+
+.navbar-nav .nav-link.active {
+  color: #f39c12; /* لون مختلف للرابط النشط */
+  font-weight: bold; /* اختيارياً لتوضيح أكثر */
+}
+
+/* ================= User Options (أيقونات) ================= */
+.user_option i {
+  color: #fff;               /* لون الأيقونات أبيض */
+  font-size: 18px;           /* حجم الأيقونات */
+  cursor: pointer;           /* شكل المؤشر عند المرور */
+}
+
+/* عند المرور على الأيقونة */
+.user_option i:hover {
+  color: #f39c12;              /* اللون عند المرور */
+}
+
+/* زر البحث داخل الهيدر */
+.nav_search-btn {
+  background: none;          /* إزالة الخلفية */
+  border: none;              /* إزالة الحدود */
+  color: #fff;               /* لون الأيقونة */
+  font-size: 18px;           /* حجم الأيقونة */
+}
+
+.nav_search-btn:hover {
+  color: #f39c12;            /* لون الأيقونة عند المرور */
+}
+
+/* ================= Order Online Button ================= */
+.order_online {
+ display: inline-block;
+  padding: 8px 30px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: none;
+  font-size: 20px;
+}
+
+.order_online:hover {
+  background-color: #e08e0b; /* لون الخلفية عند المرور */
+}
+.order_online {
+  text-transform: none; /* يلغي الـ uppercase */
+}
+
+
+/* ================= Navbar Toggler (أيقونة الهامبرغر) ================= */
+.navbar-toggler {
+  border: none;              /* إزالة الحدود */
+  color: #fff;               /* لون الأيقونة أبيض */
+  font-size: 22px;           /* حجم أيقونة الهامبرغر */
+}
+
+
+
+
+/* ========================================  */
+/* slider section */
+/* ============================================ */
+.slider_section {
+position: absolute;
+  top: 50%;               /* منتصف الهيرو عمودي */
+  left: 50%;              /* منتصف الهيرو أفقي */
+  transform: translate(-50%, -50%); /* لضبط المنتصف تمامًا */
+  width: 80%;
+}
+
+
+
+.slider_section .detail-box {
+  margin-bottom: 145px;
+  color:#ffffff;
+}
+
+.slider_section .row {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.slider_section #customCarousel1 {    /*علامة # في CSS أو JavaScript تعني اختيار عنصر بالـ ID*/ 
+  width: 100%;
+  position: unset;
+}
+
+.slider_section .detail-box h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.slider_section .detail-box p {
+  font-size: 14px;
+}
+
+.slider_section .detail-box a {
+  display: inline-block;
+  padding: 10px 45px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: none;
+  margin-top: 10px;
+}
+
+.slider_section .detail-box a:hover {
+  background-color: #e69c00;
+}
+
+.slider_section .img-box img {
+  width: 100%;
+}
+
+.slider_section .carousel-indicators {
+  position: unset;
+  margin: 0;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.slider_section .carousel-indicators li {
+  background-color: #ffffff;
+  width: 12px;
+  height: 12px;
+  border-radius: 100%;
+  opacity: 1;
+}
+
+.slider_section .carousel-indicators li.active {
+  width: 20px;
+  height: 20px;
+  background-color: #ffbe33;
+}
+
+/* ================= Start Offer Section ================= */
+
+/* الصندوق العام لكل قسم العروض */
+.offer_section {
+    position: relative;
+    padding-top: 45px; /* مسافة من الأعلى */
+    margin-top: 0;     /* إزالة أي مسافة خارجية */
+}
+
+
+/* كل صندوق عرض */
+.offer_section .box {
+    display: flex; /* ترتيب المحتوى أفقي */
+    align-items: center; /* محاذاة المحتوى عموديًا */
+    margin-top: 45px; /* مسافة بين الصناديق */
+    border-radius: 5px; /* حواف مستديرة خفيفة */
+    padding: 20px 15px; /* مساحة داخلية للصندوق */
+  background-color: #222831; /* لون الخلفية غامق */
+  color: #ffffff; /* لون النص أبيض */
+  transition: transform 0.3s, box-shadow 0.3s; /* حركة سلسة عند hover */
+}
+
+/* صندوق الصورة */
+.offer_section .box .img-box {
+    width: 175px;
+    min-width: 175px;
+    height: 175px;
+    margin-right: 15px; /* مسافة بين الصورة والنص */
+    position: relative;
+    border-radius: 100%; /* يجعل الصورة دائرية */
+    border: 5px solid #ffbe33; /* إطار ذهبي حول الصورة */
+    overflow: hidden; /* منع خروج أي جزء من الصورة */
+    transition: all 0.5s ease; /* حركة سلسة للصورة */
+}
+
+/* الصورة نفسها */
+.offer_section .box .img-box img {
+    width: 100%;
+    transition: all 0.2s; /* حركة سلسة عند التكبير */
+}
+
+/* تكبير الصورة عند المرور على الصندوق */
+.offer_section .box:hover .img-box img {
+    transform: scale(1.1);
+}
+
+/* تفاصيل العرض */
+.offer_section .box .detail-box h5 {
+    font-family: 'Dancing Script', cursive; /* خط مزخرف */
+    font-size: 24px;
+    margin: 0; /* إزالة المسافة الافتراضية */
+}
+
+/* نص نسبة الخصم أو السعر */
+.offer_section .box .detail-box h6 {
+    font-family: 'Dancing Script', cursive;
+    margin: 10px 0;
+}
+
+/* تكبير الرقم داخل h6 */
+.offer_section .box .detail-box h6 span {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* زر الطلب */
+.offer_section .box .detail-box a {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #ffbe33; /* لون الزر ذهبي */
+    color: #ffffff;
+    border-radius: 45px; /* حواف دائرية للزر */
+  border: none; /* إزالة الحدود الافتراضية */
+  transition: all 0.3s; /* حركة سلسة عند hover */
+  text-decoration: none; /* إزالة الخط السفلي للنص */
+}
+
+/* تأثير hover على الزر */
+.offer_section .box .detail-box a:hover {
+    background-color: #e69c00; /* تغير لون الزر عند المرور */
+}
+
+/* أيقونة داخل الزر */
+.offer_section .box .detail-box a svg {
+    width: 20px;
+    height: auto;
+    margin-left: 5px; /* مسافة بين النص والأيقونة */
+    fill: #ffffff; /* لون الأيقونة أبيض */
+}
+/* ================= End Offer Section ================= */
+
+/*=============start food section============== */ 
+.food_section .filters_menu {
+    padding: 0; /* إزالة الحواف الداخلية */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex; /* استخدام Flexbox لترتيب العناصر */
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap; /* السماح بتوزيع العناصر على عدة أسطر */
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center; /* محاذاة العناصر في الوسط أفقيًا */
+    list-style-type: none; /* إزالة النقاط من القائمة */
+  margin: 45px 0 20px 0; /* مسافة خارجية: أعلى وأسفل */
+}
+
+/* تصميم عناصر القائمة */
+.food_section .filters_menu li {
+    padding: 7px 25px; /* حواف داخلية */
+    cursor: pointer; /* تغيير المؤشر عند المرور */
+    border-radius: 25px; /* جعل الحواف دائرية */
+}
+
+/* تنسيق العنصر النشط */
+.food_section .filters_menu li.active {
+    background-color: #222831; /* خلفية داكنة */
+    color: #ffffff; /* لون النص أبيض */
+}
+
+/* تصميم الصندوق الأساسي */
+.food_section .box {
+    position: relative; /* يسمح بوضع عناصر داخلية مطلقة */
+  margin-top: 25px; /* مسافة من الأعلى */
+  background-color: #ffffff; /* خلفية بيضاء */
+  border-radius: 15px; /* حواف دائرية */
+  overflow: hidden; /* إخفاء أي جزء يخرج خارج الصندوق */
+  background: linear-gradient(to bottom, #f1f2f3 25px, #222831 25px); /* تدرج لوني */
+}
+
+/* تصميم صندوق الصورة */
+.food_section .box .img-box {
+    background: #f1f2f3; /* خلفية رمادية فاتحة */
+    display: flex; /* ترتيب داخلي باستخدام Flexbox */
+    justify-content: center; /* محاذاة أفقية للوسط */
+    align-items: center; /* محاذاة عمودية للوسط */
+    height: 215px; /* ارتفاع ثابت */
+    border-radius: 0 0 0 45px; /* حواف مستديرة في الزاوية السفلية اليسرى */
+    margin: -1px; /* تعديل بسيط للتموضع */
+    padding: 25px; /* مسافة داخلية */
+}
+
+/* تصميم الصور داخل صندوق الصورة */
+.food_section .box .img-box img {
+    max-width: 100%; /* عرض الصورة لا يتعدى الصندوق */
+    max-height: 145px; /* تحديد أقصى ارتفاع */
+    transition: all .2s; /* تأثير انتقال عند التحريك */
+}
+
+/* تصميم النصوص */
+.food_section .box .detail-box {
+    padding: 25px; /* مسافة داخلية للنص */
+}
+
+/* عنوان المنتج */
+.food_section .box .detail-box h5 {
+    font-weight: 600; /* سمك الخط */
+    color: #ffffff;
+}
+
+/* وصف المنتج */
+.food_section .box .detail-box p {
+    font-size: 15px; /* حجم الخط */
+    color: #fff;
+}
+
+/* السعر */
+.food_section .box .detail-box h6 {
+    margin-top: 10px; /* مسافة من الأعلى */
+    color: #fff;
+}
+
+/* صندوق الخيارات (مثل إضافة للسلة) */
+.food_section .box .options {
+    display: flex;
+    justify-content: space-between; /* توزيع العناصر على الجانبين */
+}
+
+/* زر الخيار */
+.food_section .box .options a {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%; /* شكل دائري */
+    background: #ffbe33; /* لون الخلفية */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* أيقونة داخل الزر */
+.food_section .box .options a svg {
+    width: 18px; /* حجم الأيقونة */
+    fill: #ffffff; /* لون الأيقونة */
+}
+
+/* تأثير عند مرور الماوس على الصندوق: تكبير الصورة */
+.food_section .box:hover .img-box img {
+    transform: scale(1.1);
+}
+
+/* صندوق الزر أسفل الصفحة */
+.food_section .btn-box {
+    display: flex;
+    justify-content: center; /* توسيط الزر */
+    margin-top: 45px;
+}
+
+/* تصميم الزر */
+.food_section .btn-box a {
+    display: inline-block;
+  padding: 10px 55px; /* مسافة داخلية */
+  background-color: #ffbe33; /* لون الزر */
+  color: #ffffff; /* لون النص */
+  border-radius: 45px; /* حواف دائرية */
+  transition: all 0.3s; /* تأثير انتقالي */
+  border: none; /* إزالة الإطار */
+}
+
+/* تأثير عند المرور على الزر */
+.food_section .btn-box a:hover {
+    background-color: #e69c00; /* تغيير اللون */
+}
+/*============= end food section============== */ 
+
+/* تنسيق قسم About */
+.about_section {
+  background: #222831;   /* لون الخلفية (رمادي غامق يميل للأسود) */
+  color: #ffffff;        /* النصوص باللون الأبيض */
+}
+
+/* جعل العناصر داخل الصف في منتصف الارتفاع (عموديًا) */
+.about_section .row {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+/* تنسيق صندوق الصورة */
+.about_section .img-box {
+  position: relative;
+  display: flex;              /* تفعيل الفليكس */
+  justify-content: center;    /* جعل الصورة في منتصف الصندوق */
+}
+
+/* تنسيق الصورة داخل الصندوق */
+.about_section .img-box img {
+  width: 100%;           /* الصورة تأخذ العرض كامل */
+  max-width: 445px;      /* لكن لا تتجاوز 445px */
+  position: relative;
+  z-index: 2;            /* عشان تظهر فوق أي عناصر خلفية */
+}
+
+/* تنسيق البراجراف (النصوص) */
+.about_section .detail-box p {
+  margin-top: 15px;      /* مسافة علوية بعد النص */
+}
+
+/* تنسيق زر "Read More" */
+.about_section .detail-box a {
+  display: inline-block;     /* يخلي الزر inline لكن يقبل خصائص block */
+  padding: 10px 45px;        /* مسافة داخلية (طول × عرض) */
+  background-color: #ffbe33; /* لون الخلفية (برتقالي فاتح) */
+  color: #ffffff;            /* لون النص أبيض */
+  border-radius: 45px;       /* حواف دائرية */
+  transition: all 0.3s;      /* حركة سلسة عند التفاعل */
+  border: none;
+  margin-top: 15px;          /* مسافة فوق الزر */
+}
+
+/* تغيير لون الزر عند المرور بالماوس */
+.about_section .detail-box a:hover {
+  background-color: #e69c00; /* لون برتقالي غامق */
+}
+
+/* ========================================== */
+/* 🔽🔽 بداية book section 🔽🔽 */
+/* ========================================= */
+/* قسم الحجز */
+.book_section {
+  position: relative;  /* عشان نقدر نتحكم في العناصر داخله بالنسبة له */
+}
+
+/* العنوان */
+.book_section .heading_container {
+  margin-bottom: 25px; /* مسافة أسفل العنوان */
+}
+
+/* تنسيق حقول الإدخال داخل النموذج */
+.book_section .form_container .form-control {
+  width: 100%;              /* الحقل ياخذ العرض كامل */
+  border: none;             
+  height: 50px;             /* ارتفاع الحقل */
+  margin-bottom: 25px;      /* مسافة بين كل حقل والتاني */
+  padding-left: 25px;       /* مسافة من اليسار للنص داخل الحقل */
+  border: 1px solid #999;   /* إطار رمادي */
+  outline: none;            /* إزالة الحدود عند التحديد */
+  color: #000000;           /* لون النص أسود */
+  border-radius: 5px;       /* حواف مستديرة بسيطة */
+  box-shadow: none;         /* بدون ظل */
+}
+
+/* تغيير لون النص في placeholder (النص الرمادي داخل الحقل) */
+.book_section .form_container .form-control::placeholder {
+  color: #222222;
+}
+
+/* ضبط النص الحالي في select (عشان يكون حجمه مناسب) */
+.book_section .form_container .nice-select .current {
+  font-size: 16px;
+}
+
+/* زر الحجز */
+.book_section .form_container button {
+  margin-top: 15px;             /* مسافة علوية */
+  border: none;
+  text-transform: uppercase;    /* النص كله بحروف كبيرة */
+  display: inline-block;
+  padding: 10px 55px;           /* مساحة داخلية */
+  background-color: #ffbe33;    /* لون خلفية أصفر/برتقالي */
+  color: #ffffff;               /* النص أبيض */
+  border-radius: 45px;          /* زر دائري الحواف */
+  transition: all 0.3s;         /* حركة سلسة عند التفاعل */
+}
+
+/* عند تمرير الماوس يتغير لون الزر */
+.book_section .form_container button:hover {
+  background-color: #e69c00; /* برتقالي غامق */
+}
+
+
+/* 🔼🔼 نهاية book section 🔼🔼 */
+
+/* ========================================================= */
+/* client section start */
+/* ========================================================== */
+.client_section .heading_container {
+  margin-bottom: 30px;
+}
+
+.client_section .box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin: 15px;
+}
+
+.client_section .box .img-box {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 115px;
+  position: relative;
+  margin-top: 30px;
+}
+
+.client_section .box .img-box img {
+  border-radius: 100%;
+  border: 5px solid #ffbe33;
+  position: relative;
+}
+
+.client_section .box .img-box::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background-color: #ffbe33;
+  -webkit-transform: rotate(45deg) translateX(-50%);
+          transform: rotate(45deg) translateX(-50%);
+}
+
+.client_section .box .detail-box {
+  background-color: #222831;
+  color: #ffffff;
+  padding: 25px 25px 15px 25px;
+  border-radius: 5px;
+}
+
+.client_section .box .detail-box h6 {
+  font-weight: 600;
+  font-size: 18px;
+  margin: 15px 0 5px 0;
+}
+
+.client_section .box .detail-box p {
+width: 100%;       /* يأخذ كل عرض العنصر الأب */
+  font-size: 16px;   /* حجم الخط مناسب */
+  line-height: 1.5;  /* مسافة أسطر أفضل */
+
+}
+
+.client_section .owl-carousel .owl-nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-top: 45px;
+  padding: 0 15px;
+}
+
+.client_section .owl-carousel .owl-nav .owl-prev,
+.client_section .owl-carousel .owl-nav .owl-next {
+  width: 45px;
+  height: 45px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  outline: none;
+  bottom: 0px;
+  font-size: 24px;
+  margin: 0 5px;
+  border-radius: 100%;
+}
+/* =========================================== */
+/* client section end */
+/* ================== Contact Section ================== */
+.contact_section .heading_container {
+  margin-bottom: 45px; /* مسافة تحت العنوان */
+}
+
+.contact_section .form_container .form-group {
+  margin-bottom: 25px; /* مسافة بين كل حقل وحقل */
+}
+
+.contact_section .form_container input {
+  width: 100%; /* جعل الحقل بعرض كامل */
+  border: none; /* إزالة الحدود الافتراضية */
+  height: 50px; /* ارتفاع الحقل */
+  padding-left: 25px; /* مسافة من اليسار للنص داخل الحقل */
+  background-color: transparent; /* خلفية شفافة */
+  border: 1px solid #ccc; /* خط حدود خفيف حول الحقل */
+  outline: none; /* إزالة الحدود عند التركيز */
+  color: #000000; /* لون النص داخل الحقل */
+  border-radius: 5px; /* زوايا مدورة */
+}
+
+/* ألوان placeholder داخل الحقول */
+.contact_section .form_container input::-webkit-input-placeholder { color: #222222; }
+.contact_section .form_container input:-ms-input-placeholder { color: #222222; }
+.contact_section .form_container input::-ms-input-placeholder { color: #222222; }
+.contact_section .form_container input::placeholder { color: #222222; }
+
+/* حقل الرسالة textarea */
+.contact_section .form_container input.message-box {
+  height: 120px; /* ارتفاع أكبر للرسائل */
+  border-radius: 5px; /* زوايا مدورة */
+}
+
+/* زر الإرسال */
+.contact_section .form_container .btn-box {
+  display: flex; /* استخدام flexbox */
+  justify-content: center; /* توسيط الزر أفقياً */
+}
+
+.contact_section .form_container button {
+  margin-top: 10px; /* مسافة فوق الزر */
+  border: none; /* إزالة الحدود الافتراضية */
+  text-transform: uppercase; /* تحويل النص لحروف كبيرة */
+  display: inline-block; 
+  padding: 10px 55px; /* حشوة داخل الزر */
+  background-color: #ffbe33; /* لون الخلفية */
+  color: #ffffff; /* لون النص */
+  border-radius: 0px; /* لا يوجد زوايا مدورة */
+  transition: all 0.3s; /* حركة سلسة عند التحويم */
+}
+
+.contact_section .form_container button:hover {
+  background-color: #e69c00; /* تغيير لون الخلفية عند التحويم */
+}
+
+/* ================== Footer Section ================== */
+.footer_section {
+  background-color: #222831; /* لون خلفية الفوتر */
+  color: #ffffff; /* لون النص */
+  padding: 75px 0 40px 0; /* مسافات داخلية أعلى وأسفل */
+  text-align: center; /* توسيط النصوص */
+}
+
+.footer_section h4 {
+  font-size: 28px; /* حجم العناوين */
+}
+
+.footer_section h4,
+.footer_section .footer-logo {
+  font-weight: 600; /* سمك الخط */
+  margin-bottom: 20px; /* مسافة تحت العنوان */
+  font-family: 'Dancing Script', cursive; /* نوع الخط */
+}
+
+.footer_section p {
+  color: #dbdbdb; /* لون النصوص الثانوية */
+}
+
+.footer_section .footer-col {
+  margin-bottom: 30px; /* مسافة تحت كل عمود */
+}
+
+/* روابط التواصل داخل الفوتر */
+.footer_section .footer_contact .contact_link_box {
+  display: flex;
+  flex-direction: column; /* ترتيب الروابط عمودي */
+}
+
+.footer_section .footer_contact .contact_link_box a {
+  margin: 5px 0; /* مسافة بين كل رابط */
+  color: #ffffff; /* لون النص */
+}
+
+.footer_section .footer_contact .contact_link_box a i {
+  margin-right: 5px; /* مسافة بين الأيقونة والنص */
+}
+
+.footer_section .footer_contact .contact_link_box a:hover {
+  color: #ffbe33; /* تغيير اللون عند التحويم */
+}
+
+/* شعار الفوتر */
+.footer_section .footer-logo {
+  display: block;
+  font-weight: bold;
+  font-size: 38px;
+  line-height: 1;
+  color: #ffffff;
+}
+
+/* أيقونات السوشيال ميديا */
+.footer_section .footer_social {
+  display: flex;
+  justify-content: center; /* توسيط الأيقونات */
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.footer_section .footer_social a {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* توسيط الأيقونات داخل الدائرة */
+  color: #222831; /* لون الأيقونة */
+  width: 30px;
+  height: 30px;
+  background-color: #ffffff; /* لون الخلفية */
+  border-radius: 100%; /* دائرة كاملة */
+  margin: 0 2.5px; /* مسافة بين الأيقونات */
+  font-size: 18px; /* حجم الأيقونة */
+}
+
+.footer_section .footer_social a:hover {
+  color: #ffbe33; /* تغيير اللون عند التحويم */
+}
+
+/* معلومات حقوق النشر */
+.footer_section .footer-info {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.footer_section .footer-info p {
+  color: #ffffff; 
+  margin: 0; 
+}
+
+.footer_section .footer-info p a {
+  color: inherit; /* الحفاظ على اللون الأساسي للنص */
+}

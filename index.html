@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍴Feane</title>
+    <!-- animate css -->
+    <link rel="stylesheet" href="css/animate.min.css">
+    <!-- wow css -->
+    <link rel="stylesheet" href="css/wow.min.css.css">
+<!-- fontawesome css-->
+ <link rel="stylesheet" href="css/all.min.css">
+<!-- bootstrap css -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<!-- mdbootstrap -->
+<!-- ✔️ دي مكتبة Owl Carousel → عشان نعمل سلايدر (شريط متحرك للآراء). -->
+<!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+
+<link rel="stylesheet" href="css/mdb.min.css">
+<!-- styel css -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+<div class="hero_area">
+
+  
+      <!-- Background Image -->
+      <div class="bg-box">
+        <img src="img/hero-bg.jpg" alt="Hero Background">
+      </div>
+    <!-- Header Section Starts -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <!-- "navbar" : تنسيق الـ Navbar الأساسي من Bootstrap (خلفية، padding، flex layout) -->
+          <!-- "navbar-expand-lg" : يجعل الروابط أفقية على الشاشات الكبيرة، ويجعلها قابلة للطي على الشاشات الصغيرة -->
+          <!-- "custom_nav-container" : كلاس مخصص لتعديلات إضافية خاصة بالموقع -->
+    
+          <!-- Logo -->
+          <a class="navbar-brand" href="index.html">
+            <!-- "navbar-brand" : ينسّق شعار الموقع أو اسم الموقع داخل الـ Navbar -->
+            <span>Feane</span>
+          </a>
+    
+          <!-- Toggler Button for Mobile -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <!-- "navbar-toggler" : زر يظهر فقط على الشاشات الصغيرة لفتح/إغلاق الروابط -->
+            <!-- data-bs-toggle="collapse" : يخبر Bootstrap أن هذا الزر يتحكم في عنصر يمكن طيه/فتحه -->
+            <!-- data-bs-target="#navbarSupportedContent" : يحدد العنصر الذي سيتم طيه/فتحه عند الضغط على الزر -->
+            <i class="fa fa-bars"></i> <!-- أيقونة الخطوط الثلاثة لتمثيل زر القائمة -->
+          </button>
+    
+          <!-- Navbar Links -->
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <!-- "collapse" : تجعل العنصر مخفي افتراضيًا على الشاشات الصغيرة -->
+            <!-- "navbar-collapse" : تجعل القايمة تتصرف كقائمة Navbar عند توسيعها -->
+            <ul class="navbar-nav mx-auto">
+              <!-- "navbar-nav" : تنسيق عناصر القايمة داخل Navbar -->
+              <!-- "mx-auto" : يجعل القايمة في المنتصف أفقيًا -->
+    
+              <li class="nav-item active">
+                <!-- "nav-item" : ينسّق كل عنصر من عناصر القائمة -->
+                <a class="nav-link active" href="index.html">
+                  <!-- "nav-link" : ينسّق الرابط داخل الـ Navbar (اللون، padding، hover effects) -->
+                  Home <span class="sr-only">(current)</span>
+                  <!-- "sr-only" : نص فقط لقارئ الشاشة، لا يظهر بصريًا -->
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Abou">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Book Table">Book Table</a>
+              </li>
+            </ul>
+    
+            <!-- User Options -->
+            <div class="user_option d-flex align-items-center gap-3">
+              <!-- "d-flex" : يجعل العناصر داخل هذا الـ div في صف (Flexbox) -->
+              <!-- "align-items-center" : يجعل العناصر مصطفة عموديًا في المنتصف -->
+              <!-- "gap-3" : يضيف مسافة ثابتة بين كل عنصر والعنصر المجاور له -->
+    
+              <!-- User Icon -->
+              <a href="#" class="user_link">
+                <i class="fa fa-user" aria-hidden="true"></i>
+              </a>
+    
+              <!-- Cart Icon -->
+              <a class="cart_link" href="#">
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+              </a>
+    
+              <!-- Search Button -->
+              <form class="form-inline">
+                <!-- "form-inline" : يجعل الفورم أفقيًا داخل Flexbox -->
+                <button class="btn my-2 my-sm-0 nav_search-btn" type="submit">
+                  <!-- "btn" : زر جاهز من Bootstrap مع padding ولون افتراضي -->
+                  <!-- "my-2" : margin عمودي صغير على جميع الشاشات -->
+                  <!-- "my-sm-0" : margin عمودي = 0 على الشاشات الصغيرة فما فوق -->
+                  <i class="fa fa-search" aria-hidden="true"></i>
+                  <!--aria-hidden="true" علشان تخفى الايقونه لقراءه الشاشات  -->
+                </button>
+              </form>
+    
+              <!-- Order Online -->
+              <a href="#" class="order_online btn btn-warning text-white">
+                <!-- "btn" : يجعل الرابط يظهر كزر -->
+                <!-- "btn-warning" : لون الزر جاهز من Bootstrap (برتقالي فاتح) -->
+                <!-- "text-white" : يجعل النص أبيض -->
+                Order Online
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- Header Section Ends -->
+    <!-- ============================================== -->
+          <!-- slider section -->
+    <!-- ========================================== -->
+    <section class="slider_section ">
+      <!-- Carousel Wrapper: يبدأ الكاروسيل ويحدد السلايدر -->
+      <div id="customCarousel1" class="carousel slide" data-ride="carousel">
+        
+        <!-- Carousel Inner: يحتوي كل السلايدات -->
+        <div class="carousel-inner">
+    
+          <!-- Slide 1 -->
+           <!-- carousel-item = شريحة واحدة من السلايدر -->
+          <div class="carousel-item active"> <!-- "active" لتحديد أن هذا السلايد يظهر أولاً -->
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7 col-lg-6 ">
+    
+                  <div class="detail-box">
+                    <h1>Fresh & Tasty Meals</h1> <!-- عنوان السلايد -->
+                   <p>
+                      Enjoy the most delicious fast food made from carefully selected fresh ingredients to ensure an unforgettable dining experience. We focus on presenting each meal in a way that highlights natural flavors and combines quality with amazing taste, making every bite a moment of joy.
+                  </p><!-- وصف السلايد -->
+                    <div class="btn-box">
+                      <a href="" class="btn1">Order Now</a> <!-- زر الطلب -->
+                    </div>
+    
+                  </div>
+    
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Slide 2 -->
+          <div class="carousel-item"> <!-- هذا السلايد يظهر بعد الأول -->
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7 col-lg-6 ">
+                  <div class="detail-box">
+                    <h1>Fast Delivery Service</h1>
+                    <p>We offer quick and seamless delivery right to your door or office, ensuring your meal arrives hot and fresh within minutes. Our team guarantees perfect packaging and on-time delivery, so you can enjoy your food without any delay or hassle, wherever you are.</p>
+  
+                    <div class="btn-box">
+                      <a href="" class="btn1">Order Now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Slide 3 -->
+          <div class="carousel-item"> <!-- هذا السلايد يظهر بعد الثاني -->
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7 col-lg-6 ">
+                  <div class="detail-box">
+                    <h1>Variety of Flavors</h1>
+                   <p>Explore a wide range of innovative flavors, from burgers and pizzas to salads and appetizers, catering to all tastes. We provide options for kids and adults, meat lovers and vegetarians alike, so you’ll always find something that satisfies your cravings and keeps you coming back for more.</p>
+  
+                    <div class="btn-box">
+                      <a href="" class="btn1">Order Now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+    
+        <!-- Carousel Indicators: النقاط الصغيرة لتحديد أي سلايد نشط -->
+        <div class="container">
+          <ol class="carousel-indicators">
+            <li data-target="#customCarousel1" data-slide-to="0" class="active"></li> <!-- السلايد الأول -->
+            <li data-target="#customCarousel1" data-slide-to="1"></li> <!-- السلايد الثاني -->
+            <li data-target="#customCarousel1" data-slide-to="2"></li> <!-- السلايد الثالث -->
+          </ol>
+        </div>
+    
+      </div>
+    </section>
+   
+  </div>
+  <!--================== end slider section========== -->
+<!-- ================= Offer Section ================= -->
+<section class="offer_section layout_padding-bottom">
+  <div class="offer_container">
+    <div class="container">
+      <div class="row">
+
+        <!-- العرض الأول -->
+        <div class="col-md-6">
+          <div class="box">
+            <!-- صورة العرض -->
+            <div class="img-box">
+              <img src="img/o1.jpg" alt="Tasty Thursdays">
+            </div>
+            <!-- تفاصيل العرض -->
+            <div class="detail-box">
+              <!-- عنوان العرض -->
+              <h5>Tasty Thursdays</h5>
+              <!-- نسبة الخصم -->
+              <h6><span>20%</span> Off</h6>
+              <!-- زر الطلب مع أيقونة Font Awesome -->
+              <a href="">
+                Order Now <i class="fa fa-shopping-cart"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- العرض الثاني -->
+        <div class="col-md-6">
+          <div class="box">
+            <!-- صورة العرض -->
+            <div class="img-box">
+              <img src="img/o2.jpg" alt="Pizza Days">
+            </div>
+            <!-- تفاصيل العرض -->
+            <div class="detail-box">
+              <!-- عنوان العرض -->
+              <h5>Pizza Days</h5>
+              <!-- نسبة الخصم -->
+              <h6><span>15%</span> Off</h6>
+              <!-- زر الطلب مع أيقونة Font Awesome -->
+              <a href="">
+                Order Now <i class="fa fa-shopping-cart"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= End Offer Section ================= -->
+
+<!--=================start food section=================== -->
+<section class="food_section layout_padding-bottom" id="Menu">
+    <div class="container">
+        <div class="heading_container heading_center">
+            <h2>Our Menu</h2>
+        </div>
+        
+        <!-- تصفية الأنواع -->
+        <ul class="filters_menu">
+            <li class="active" data-filter="*">All</li>
+            <li data-filter=".burger">Burger</li>
+            <li data-filter=".pizza">Pizza</li>
+            <li data-filter=".pasta">Pasta</li>
+            <li data-filter=".fries">Fries</li>
+        </ul>
+    
+        <div class="filters-content">
+            <div class="row grid">
+                
+                <!-- Pizza -->
+                <div class="col-sm-6 col-lg-4 all pizza">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f1.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Delicious Pizza</h5>
+                            <p>Our classic Italian-style pizza is baked with fresh mozzarella, tangy tomato sauce, and a blend of aromatic herbs for an unforgettable taste.</p>
+                            <div class="options">
+                                <h6>$20</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Burger -->
+                <div class="col-sm-6 col-lg-4 all burger">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f2.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Delicious Burger</h5>
+                            <p>Juicy beef patty with melted cheese, crispy lettuce, and our signature sauce served in a freshly toasted bun.</p>
+                            <div class="options">
+                                <h6>$15</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizza -->
+                <div class="col-sm-6 col-lg-4 all pizza">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f3.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Cheesy Pizza</h5>
+                            <p>Loaded with extra cheese, fresh vegetables, and a perfectly crispy crust for cheese lovers.</p>
+                            <div class="options">
+                                <h6>$17</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pasta -->
+                <div class="col-sm-6 col-lg-4 all pasta">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f4.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Delicious Pasta</h5>
+                            <p>Creamy Alfredo pasta made with fresh cream, parmesan cheese, and your choice of chicken or vegetables.</p>
+                            <div class="options">
+                                <h6>$18</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fries -->
+                <div class="col-sm-6 col-lg-4 all fries">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f5.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>French Fries</h5>
+                            <p>Golden, crispy fries seasoned to perfection and served hot for the perfect side snack.</p>
+                            <div class="options">
+                                <h6>$10</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizza -->
+                <div class="col-sm-6 col-lg-4 all pizza">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f6.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Spicy Pizza</h5>
+                            <p>A fiery twist on the classic pizza, topped with jalapenos, spicy sausage, and hot chili flakes.</p>
+                            <div class="options">
+                                <h6>$15</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Burger -->
+                <div class="col-sm-6 col-lg-4 all burger">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f7.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Tasty Burger</h5>
+                            <p>Grilled beef burger with smoky barbecue sauce, caramelized onions, and a slice of cheddar cheese.</p>
+                            <div class="options">
+                                <h6>$12</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Double Cheese Burger -->
+                <div class="col-sm-6 col-lg-4 all burger">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f8.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Double Cheese Burger</h5>
+                            <p>Two layers of juicy beef, double cheese, and fresh veggies for the ultimate burger experience.</p>
+                            <div class="options">
+                                <h6>$14</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pasta -->
+                <div class="col-sm-6 col-lg-4 all pasta">
+                    <div class="box">
+                        <div class="img-box">
+                            <img src="img/f9.png" alt="">
+                        </div>
+                        <div class="detail-box">
+                            <h5>Tomato Basil Pasta</h5>
+                            <p>Fresh pasta tossed with tomato basil sauce, garlic, and olive oil for a light Italian flavor.</p>
+                            <div class="options">
+                                <h6>$10</h6>
+                                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div> <!-- row grid end -->
+        </div> <!-- filters-content end -->
+    
+        <!-- زر عرض المزيد -->
+        <div class="btn-box">
+            <a href="#">View More</a>
+        </div>
+    </div> <!-- container end -->
+</section>
+
+<!--================= End food section=================== -->
+
+  <!--================= about section ====================-->
+  <section class="about_section layout_padding" id="About">
+    <div class="container">
+
+      <div class="row">
+        <!-- صورة تعريفية بالقسم -->
+        <div class="col-md-6">
+          <div class="img-box">
+            <img src="img/about-img.png" alt="About Image">
+          </div>
+        </div>
+
+        <!-- نص تعريفي بالشركة -->
+        <div class="col-md-6">
+          <div class="detail-box">
+            <div class="heading_container">
+              <h2>
+                We Are Feane
+              </h2>
+            </div>
+            <p>
+              At Feane, we believe in creating unforgettable dining experiences.  
+              Our mission is to serve delicious food made with passion, fresh ingredients,  
+              and a touch of creativity. Whether you are enjoying a casual meal or a special occasion,  
+              Feane is here to make every moment flavorful and memorable.
+            </p>
+            <a href="">
+              Read More
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!--=============== end about section================= -->
+
+
+  <!-- =================book section =====================-->
+  <section class="book_section layout_padding" id="Book Table">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          Book A Table
+        </h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form_container">
+            <form action="">
+              <div>
+                <input type="text" class="form-control" placeholder="Your Name" />
+              </div>
+              <div>
+                <input type="text" class="form-control" placeholder="Phone Number" />
+              </div>
+              <div>
+                <input type="email" class="form-control" placeholder="Your Email" />
+              </div>
+              <div>
+                <select class="form-control nice-select wide">
+                  <option value="" disabled selected>
+                    How many persons?
+                  </option>
+                  <option value="">
+                    2
+                  </option>
+                  <option value="">
+                    3
+                  </option>
+                  <option value="">
+                    4
+                  </option>
+                  <option value="">
+                    5
+                  </option>
+                </select>
+              </div>
+              <div>
+                <input type="date" class="form-control">
+              </div>
+              <div class="btn_box">
+                <button>
+                  Book Now
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+           <div class="col-md-6">
+          <div class="map_container ">
+<div style="width:100%; height:400px; border-radius:10px; overflow:hidden;">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3450.505951322319!2d31.235711615113276!3d30.044419981878334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c0b9be2b3f%3A0xf4d54e9d8a5c3f6!2sCairo%2C%20Egypt!5e0!3m2!1sen!2seg!4v1692886543210!5m2!1sen!2seg"
+    width="100%"
+    height="100%"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--================= end book section=============== -->
+
+<!--======================= client section =================-->
+<section class="client_section layout_padding-bottom"> 
+  <!-- layout_padding-bottom = كلاس خاص معمول في CSS عندك (مش بوتستراب) -->
+  
+  <div class="container">
+    <!-- container = من Bootstrap → بيعمل حاوية بعرض ثابت وبيخلي المحتوى متجاوب في النص -->
+    
+    <div class="heading_container heading_center psudo_white_primary mb_45">
+      <!-- heading_container + heading_center + psudo_white_primary = كلاسات مخصصة عندك -->
+      <!-- mb_45 = كلاس مخصص عندك (لكن لو mb-4 أو mb-5 تبقى Bootstrap → margin-bottom) -->
+      
+      <h2>What Says Our Customers</h2>
+    </div>
+
+    <div class="carousel-wrap row">
+      <!-- row = من Bootstrap → بيعمل صف لتقسيم المحتوى لأعمدة (columns) -->
+      <!-- carousel-wrap = كلاس خاص معمول عندك -->
+
+      <div class="owl-carousel client_owl-carousel">
+        <!-- owl-carousel + client_owl-carousel = مش بوتستراب → دول مكتبة Owl Carousel -->
+
+        <!-- رأي العميل الأول -->
+        <div class="item">
+          <!-- item = خاص بالـ Owl Carousel -->
+          <div class="box">
+            <div class="detail-box">
+              <p>
+                "The food here is absolutely delicious, and the service is always friendly. 
+                I really enjoy visiting this place with my family!"
+              </p>
+              <h6>Moana Michell</h6>
+              <p>Loyal Customer</p>
+            </div>
+            <div class="img-box">
+              <img src="img/client1.jpg" alt="Customer Moana Michell" class="box-img">
+              <!-- box-img = كلاس خاص عندك لتنسيق الصورة (مش بوتستراب) -->
+            </div>
+          </div>
+        </div>
+
+        <!-- رأي العميل الثاني -->
+        <div class="item">
+          <div class="box">
+            <div class="detail-box">
+              <p>
+                "Great atmosphere and tasty meals! The staff always makes me feel welcome, 
+                and I would highly recommend it to anyone."
+              </p>
+              <h6>Mike Hamell</h6>
+              <p>Regular Visitor</p>
+            </div>
+            <div class="img-box">
+              <img src="img/client2.jpg" alt="Customer Mike Hamell" class="box-img">
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- end owl-carousel -->
+    </div> <!-- end row -->
+  </div> <!-- end container -->
+</section>
+<!--======================= end client section ========================-->
+
+<!-- ====================== footer section ====================== -->
+<footer class="footer_section">
+  <div class="container">
+    <div class="row">
+
+      <!-- ====== العمود الثالث: ساعات العمل ====== -->
+      <div class="col-12 col-md-4 footer-col order-1 order-md-3">
+        <h4>Opening Hours</h4>
+        <p>Everyday</p>
+        <p>10.00 Am - 10.00 Pm</p>
+      </div>
+
+      <!-- ====== العمود الأول: معلومات التواصل ====== -->
+      <div class="col-12 col-md-4 footer-col order-2 order-md-1">
+        <div class="footer_contact">
+          <h4>Contact Us</h4>
+          <div class="contact_link_box">
+            <a href="#">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Location</span>
+            </a>
+            <a href="#">
+              <i class="fas fa-phone-alt"></i>
+              <span>Call +01 1234567890</span>
+            </a>
+            <a href="#">
+              <i class="fas fa-envelope"></i>
+              <span>demo@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== العمود الثاني: شعار الموقع + الروابط الاجتماعية ====== -->
+      <div class="col-12 col-md-4 footer-col order-3 order-md-2">
+        <div class="footer_detail">
+          <a href="#" class="footer-logo">Feane</a>
+          <p>
+            Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with
+          </p>
+          <div class="footer_social">
+            <!-- الروابط الاجتماعية -->
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- end row -->
+
+    <!-- ====== معلومات حقوق النشر ====== -->
+    <div class="footer-info text-center mt-4">
+      <p>
+        &copy; <span id="displayYear"></span> All Rights Reserved By
+        <a href="https://html.design/">Free Html Templates</a><br><br>
+        &copy; <span id="displayYear"></span> Distributed By
+        <a href="https://themewagon.com/" target="_blank">ThemeWagon</a>
+      </p>
+    </div>
+
+  </div> <!-- end container -->
+
+</footer>
+<!-- ====================== end footer section ====================== -->
+
+
+<!-- fontawesome js-->
+<script src="JS/all.min.js"></script>
+<!-- wow js -->
+<script src="JS/wow.min.js"></script>
+<script>new WOW().init();</script>
+<!-- /wow js -->
+
+<!-- jquery js -->
+<script src="JS/jquery.slim.min.js"></script>
+<!-- popper js (مطلوب لتشغيل بعض مكونات بوتستراب زي dropdown, tooltip) -->
+<script src="JS/popper.min.js"></script>
+<!-- bootstrap js -->
+<script src="JS/bootstrap.min.js"></script>
+<!-- mdbootstrap (إضافة جاهزة فوق Bootstrap بتدي ستايلات إضافية) -->
+<script src="JS/mdb.umd.min.js"></script>
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- ملف الجافا سكريبت الرئيسي بتاعك -->
+<script src="JS/main.js"></script>
+
+</body>
+</html>
